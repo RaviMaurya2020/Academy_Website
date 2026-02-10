@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="1" name="Test">
+    <classes>
+      <class name="TestCase.TC001_Login"/>
+      <class name="TestCase.TC002_StartTest"/>
+      <class name="TestCase.TC003_WriteTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
